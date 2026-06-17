@@ -1,0 +1,735 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Ola Nordmann",
+      "role": "TUE",
+      "company": "Elektro AS",
+      "disciplines": [
+        "Elektro"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Kari Nilsen",
+      "role": "UE",
+      "company": "Rørlegger AS",
+      "disciplines": [
+        "Rør"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Per Hansen",
+      "role": "TE",
+      "company": "Hovedentreprenør AS"
+    },
+    {
+      "id": 4,
+      "name": "Lise Jensen",
+      "role": "BH",
+      "company": "Statens Bygg"
+    }
+  ],
+  "keos": [
+    {
+      "id": 1,
+      "sender_id": 1,
+      "receiver_id": 3,
+      "title": "Endring 1 - Elektro AS",
+      "reference": "KEO-1-1",
+      "price": 51444,
+      "time_days": 7,
+      "description": "Dette er en automatisk generert test-KEO for Elektro AS. Gjelder ekstraarbeid for rør.",
+      "status": "Utkast",
+      "discipline": "Elektro",
+      "created_at": "2026-02-25T07:05:50.394Z",
+      "updated_at": "2026-03-13T12:01:23.553Z"
+    },
+    {
+      "id": 2,
+      "sender_id": 1,
+      "receiver_id": 3,
+      "title": "Endring 2 - Elektro AS",
+      "reference": "KEO-1-2",
+      "price": 25774,
+      "time_days": 8,
+      "description": "Dette er en automatisk generert test-KEO for Elektro AS. Gjelder ekstraarbeid for annet.",
+      "status": "Utkast",
+      "discipline": "Elektro",
+      "created_at": "2026-03-07T04:28:18.518Z",
+      "updated_at": "2026-03-13T12:01:23.553Z"
+    },
+    {
+      "id": 3,
+      "sender_id": 1,
+      "receiver_id": 3,
+      "title": "Endring 3 - Elektro AS",
+      "reference": "KEO-1-3",
+      "price": 15539,
+      "time_days": 10,
+      "description": "Dette er en automatisk generert test-KEO for Elektro AS. Gjelder ekstraarbeid for elektro.",
+      "status": "Godkjent",
+      "discipline": "Elektro",
+      "created_at": "2026-03-07T07:04:50.295Z",
+      "updated_at": "2026-03-13T12:01:23.553Z"
+    },
+    {
+      "id": 4,
+      "sender_id": 1,
+      "receiver_id": 3,
+      "title": "Endring 4 - Elektro AS",
+      "reference": "KEO-1-4",
+      "price": 28808,
+      "time_days": 4,
+      "description": "Dette er en automatisk generert test-KEO for Elektro AS. Gjelder ekstraarbeid for bygg.",
+      "status": "Under behandling",
+      "discipline": "Elektro",
+      "created_at": "2026-03-01T11:59:58.864Z",
+      "updated_at": "2026-05-20T12:16:59.546Z"
+    },
+    {
+      "id": 5,
+      "sender_id": 1,
+      "receiver_id": 3,
+      "title": "Endring 5 - Elektro AS",
+      "reference": "KEO-1-5",
+      "price": 14916,
+      "time_days": 5,
+      "description": "Dette er en automatisk generert test-KEO for Elektro AS. Gjelder ekstraarbeid for rør.",
+      "status": "Godkjent",
+      "discipline": "Elektro",
+      "created_at": "2026-03-10T10:42:47.846Z",
+      "updated_at": "2026-05-20T10:42:23.088Z",
+      "markup_percent": 0,
+      "extra_costs": 0,
+      "calculation_lines": [
+        {
+          "id": "base",
+          "description": "Opprinnelig sum",
+          "unit": "stk",
+          "quantity": 1,
+          "unit_price": 14916,
+          "total": 14916
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "sender_id": 1,
+      "receiver_id": 3,
+      "title": "Endring 6 - Elektro AS",
+      "reference": "KEO-1-6",
+      "price": 49367,
+      "time_days": 11,
+      "description": "Dette er en automatisk generert test-KEO for Elektro AS. Gjelder ekstraarbeid for elektro.",
+      "status": "Godkjent",
+      "discipline": "Elektro",
+      "created_at": "2026-03-02T23:39:50.230Z",
+      "updated_at": "2026-05-20T10:48:16.042Z",
+      "markup_percent": 0,
+      "extra_costs": 0,
+      "calculation_lines": [
+        {
+          "id": "base",
+          "description": "Opprinnelig sum",
+          "unit": "stk",
+          "quantity": 1,
+          "unit_price": 49367,
+          "total": 49367
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "sender_id": 1,
+      "receiver_id": 3,
+      "title": "Endring 7 - Elektro AS",
+      "reference": "KEO-1-7",
+      "price": 47145,
+      "time_days": 9,
+      "description": "Dette er en automatisk generert test-KEO for Elektro AS. Gjelder ekstraarbeid for rør.",
+      "status": "Omstridt",
+      "discipline": "Elektro",
+      "created_at": "2026-03-07T21:15:05.981Z",
+      "updated_at": "2026-05-20T12:06:51.137Z"
+    },
+    {
+      "id": 8,
+      "sender_id": 1,
+      "receiver_id": 3,
+      "title": "Endring 8 - Elektro AS",
+      "reference": "KEO-1-8",
+      "price": 9854,
+      "time_days": 10,
+      "description": "Dette er en automatisk generert test-KEO for Elektro AS. Gjelder ekstraarbeid for bygg.",
+      "status": "Godkjent",
+      "discipline": "Elektro",
+      "created_at": "2026-02-23T23:40:50.519Z",
+      "updated_at": "2026-05-20T10:47:33.197Z"
+    },
+    {
+      "id": 9,
+      "sender_id": 1,
+      "receiver_id": 3,
+      "title": "Endring 9 - Elektro AS",
+      "reference": "KEO-1-9",
+      "price": 19175,
+      "time_days": 0,
+      "description": "Dette er en automatisk generert test-KEO for Elektro AS. Gjelder ekstraarbeid for annet.",
+      "status": "Utkast",
+      "discipline": "Elektro",
+      "created_at": "2026-02-16T17:51:45.428Z",
+      "updated_at": "2026-03-13T12:01:23.553Z"
+    },
+    {
+      "id": 10,
+      "sender_id": 1,
+      "receiver_id": 3,
+      "title": "Endring 10 - Elektro AS",
+      "reference": "KEO-1-10",
+      "price": 13892,
+      "time_days": 8,
+      "description": "Dette er en automatisk generert test-KEO for Elektro AS. Gjelder ekstraarbeid for annet.",
+      "status": "Under behandling",
+      "discipline": "Elektro",
+      "created_at": "2026-02-20T10:21:11.392Z",
+      "updated_at": "2026-05-20T12:25:40.266Z"
+    },
+    {
+      "id": 11,
+      "sender_id": 2,
+      "receiver_id": 3,
+      "title": "Endring 1 - Rørlegger AS",
+      "reference": "KEO-2-1",
+      "price": 30631,
+      "time_days": 11,
+      "description": "Dette er en automatisk generert test-KEO for Rørlegger AS. Gjelder ekstraarbeid for elektro.",
+      "status": "Under behandling",
+      "discipline": "Rør",
+      "created_at": "2026-02-22T15:08:38.169Z",
+      "updated_at": "2026-05-20T12:16:20.218Z"
+    },
+    {
+      "id": 12,
+      "sender_id": 2,
+      "receiver_id": 3,
+      "title": "Endring 2 - Rørlegger AS",
+      "reference": "KEO-2-2",
+      "price": 41017,
+      "time_days": 11,
+      "description": "Dette er en automatisk generert test-KEO for Rørlegger AS. Gjelder ekstraarbeid for elektro.",
+      "status": "Godkjent",
+      "discipline": "Rør",
+      "created_at": "2026-02-22T15:25:53.353Z",
+      "updated_at": "2026-03-13T12:01:23.553Z"
+    },
+    {
+      "id": 13,
+      "sender_id": 2,
+      "receiver_id": 3,
+      "title": "Endring 3 - Rørlegger AS",
+      "reference": "KEO-2-3",
+      "price": 26437,
+      "time_days": 8,
+      "description": "Dette er en automatisk generert test-KEO for Rørlegger AS. Gjelder ekstraarbeid for annet.",
+      "status": "Avslått",
+      "discipline": "Rør",
+      "created_at": "2026-02-15T14:41:05.718Z",
+      "updated_at": "2026-03-13T12:01:23.553Z"
+    },
+    {
+      "id": 14,
+      "sender_id": 2,
+      "receiver_id": 3,
+      "title": "Endring 4 - Rørlegger AS",
+      "reference": "KEO-2-4",
+      "price": 42704,
+      "time_days": 10,
+      "description": "Dette er en automatisk generert test-KEO for Rørlegger AS. Gjelder ekstraarbeid for rør.",
+      "status": "Godkjent",
+      "discipline": "Rør",
+      "created_at": "2026-02-26T19:24:28.461Z",
+      "updated_at": "2026-03-13T12:01:23.553Z"
+    },
+    {
+      "id": 15,
+      "sender_id": 2,
+      "receiver_id": 3,
+      "title": "Endring 5 - Rørlegger AS",
+      "reference": "KEO-2-5",
+      "price": 39429,
+      "time_days": 1,
+      "description": "Dette er en automatisk generert test-KEO for Rørlegger AS. Gjelder ekstraarbeid for bygg.",
+      "status": "Godkjent",
+      "discipline": "Rør",
+      "created_at": "2026-02-27T08:51:08.152Z",
+      "updated_at": "2026-03-13T12:01:23.553Z"
+    },
+    {
+      "id": 16,
+      "sender_id": 2,
+      "receiver_id": 3,
+      "title": "Endring 6 - Rørlegger AS",
+      "reference": "KEO-2-6",
+      "price": 27405,
+      "time_days": 12,
+      "description": "Dette er en automatisk generert test-KEO for Rørlegger AS. Gjelder ekstraarbeid for elektro.",
+      "status": "Godkjent",
+      "discipline": "Rør",
+      "created_at": "2026-03-11T23:13:53.974Z",
+      "updated_at": "2026-05-20T10:00:08.317Z"
+    },
+    {
+      "id": 17,
+      "sender_id": 2,
+      "receiver_id": 3,
+      "title": "Endring 7 - Rørlegger AS",
+      "reference": "KEO-2-7",
+      "price": 43390,
+      "time_days": 7,
+      "description": "Dette er en automatisk generert test-KEO for Rørlegger AS. Gjelder ekstraarbeid for bygg.",
+      "status": "Under behandling",
+      "discipline": "Rør",
+      "created_at": "2026-03-07T15:05:42.369Z",
+      "updated_at": "2026-05-20T10:46:35.338Z"
+    },
+    {
+      "id": 18,
+      "sender_id": 2,
+      "receiver_id": 3,
+      "title": "Endring 8 - Rørlegger AS",
+      "reference": "KEO-2-8",
+      "price": 51792,
+      "time_days": 7,
+      "description": "Dette er en automatisk generert test-KEO for Rørlegger AS. Gjelder ekstraarbeid for rør.",
+      "status": "Avslått",
+      "discipline": "Rør",
+      "created_at": "2026-02-26T03:46:25.880Z",
+      "updated_at": "2026-03-13T12:01:23.553Z"
+    },
+    {
+      "id": 19,
+      "sender_id": 2,
+      "receiver_id": 3,
+      "title": "Endring 9 - Rørlegger AS",
+      "reference": "KEO-2-9",
+      "price": 24257,
+      "time_days": 6,
+      "description": "Dette er en automatisk generert test-KEO for Rørlegger AS. Gjelder ekstraarbeid for annet.",
+      "status": "Godkjent",
+      "discipline": "Rør",
+      "created_at": "2026-02-20T11:46:59.913Z",
+      "updated_at": "2026-03-13T12:01:23.553Z"
+    },
+    {
+      "id": 20,
+      "sender_id": 2,
+      "receiver_id": 3,
+      "title": "Endring 10 - Rørlegger AS",
+      "reference": "KEO-2-10",
+      "price": 26631,
+      "time_days": 6,
+      "description": "Dette er en automatisk generert test-KEO for Rørlegger AS. Gjelder ekstraarbeid for annet.",
+      "status": "Avslått",
+      "discipline": "Rør",
+      "created_at": "2026-02-22T07:07:22.768Z",
+      "updated_at": "2026-03-13T12:01:23.553Z"
+    },
+    {
+      "id": 21,
+      "sender_id": 3,
+      "receiver_id": 4,
+      "title": "Videresendt: Endring 7 - Elektro AS",
+      "reference": "KEO-1-7",
+      "price": 60966.75,
+      "time_days": 9,
+      "description": "Opprinnelig krav fra Ola Nordmann (EO-7):\nDette er en automatisk generert test-KEO for Elektro AS. Gjelder ekstraarbeid for rør. sdfsdf",
+      "status": "Avslått",
+      "parent_keo_id": 7,
+      "markup_percent": 15,
+      "extra_costs": 6750,
+      "discipline": "Elektro",
+      "calculation_lines": [
+        {
+          "id": "ue-flat",
+          "description": "Opprinnelig sum",
+          "unit": "stk",
+          "quantity": 1,
+          "unit_price": 47145,
+          "total": 47145
+        },
+        {
+          "id": "1779270683880",
+          "description": "Hjelpearbeid",
+          "unit": "Timer",
+          "quantity": 5,
+          "unit_price": 850,
+          "total": 4250,
+          "isTeLine": true
+        },
+        {
+          "id": "1779270713733",
+          "description": "Materiell",
+          "unit": "Sum",
+          "quantity": 1,
+          "unit_price": 2500,
+          "total": 2500,
+          "isTeLine": true
+        },
+        {
+          "id": "markup",
+          "description": "Totalentreprenør påslag (15%)",
+          "unit": "%",
+          "quantity": 1,
+          "unit_price": 7071.75,
+          "total": 7071.75,
+          "isTeLine": true
+        }
+      ],
+      "created_at": "2026-05-20T09:52:15.893Z",
+      "updated_at": "2026-05-20T09:52:15.893Z"
+    },
+    {
+      "id": 22,
+      "sender_id": 3,
+      "receiver_id": 4,
+      "title": "Videresendt: Endring 6 - Rørlegger AS",
+      "reference": "KEO-2-6",
+      "price": 31515.75,
+      "time_days": 12,
+      "description": "Opprinnelig krav fra Kari Nilsen (EO-16):\nDette er en automatisk generert test-KEO for Rørlegger AS. Gjelder ekstraarbeid for elektro.",
+      "status": "Godkjent",
+      "parent_keo_id": 16,
+      "markup_percent": 15,
+      "extra_costs": 0,
+      "discipline": "Rør",
+      "calculation_lines": [
+        {
+          "id": "ue-flat",
+          "description": "Opprinnelig sum",
+          "unit": "stk",
+          "quantity": 1,
+          "unit_price": 27405,
+          "total": 27405
+        },
+        {
+          "id": "1779271089793",
+          "description": "slett",
+          "unit": "Timer",
+          "quantity": 1,
+          "unit_price": 0,
+          "total": 0,
+          "isTeLine": true
+        },
+        {
+          "id": "markup",
+          "description": "Totalentreprenør påslag (15%)",
+          "unit": "%",
+          "quantity": 1,
+          "unit_price": 4110.75,
+          "total": 4110.75,
+          "isTeLine": true
+        }
+      ],
+      "created_at": "2026-05-20T09:58:18.630Z",
+      "updated_at": "2026-05-20T10:00:08.317Z"
+    },
+    {
+      "id": 23,
+      "sender_id": 3,
+      "receiver_id": 4,
+      "title": "Videresendt: Endring 7 - Rørlegger AS",
+      "reference": "KEO-2-7",
+      "price": 49898.5,
+      "time_days": 7,
+      "description": "Opprinnelig krav fra Kari Nilsen (EO-17):\nDette er en automatisk generert test-KEO for Rørlegger AS. Gjelder ekstraarbeid for bygg.",
+      "status": "Innsendt",
+      "parent_keo_id": 17,
+      "markup_percent": 15,
+      "extra_costs": 0,
+      "discipline": "Rør",
+      "calculation_lines": [
+        {
+          "id": "ue-flat",
+          "description": "Opprinnelig sum",
+          "unit": "stk",
+          "quantity": 1,
+          "unit_price": 43390,
+          "total": 43390
+        },
+        {
+          "id": "markup",
+          "description": "Totalentreprenør påslag (15%)",
+          "unit": "%",
+          "quantity": 1,
+          "unit_price": 6508.5,
+          "total": 6508.5,
+          "isTeLine": true
+        }
+      ],
+      "created_at": "2026-05-20T10:46:35.332Z",
+      "updated_at": "2026-05-20T10:46:35.332Z"
+    },
+    {
+      "id": 24,
+      "sender_id": 3,
+      "receiver_id": 4,
+      "title": "Videresendt: Endring 8 - Elektro AS",
+      "reference": "KEO-1-8",
+      "price": 11332.1,
+      "time_days": 10,
+      "description": "Opprinnelig krav fra Ola Nordmann (EO-8):\nDette er en automatisk generert test-KEO for Elektro AS. Gjelder ekstraarbeid for bygg.",
+      "status": "Godkjent",
+      "parent_keo_id": 8,
+      "markup_percent": 15,
+      "extra_costs": 0,
+      "discipline": "Elektro",
+      "calculation_lines": [
+        {
+          "id": "ue-flat",
+          "description": "Opprinnelig sum",
+          "unit": "stk",
+          "quantity": 1,
+          "unit_price": 9854,
+          "total": 9854
+        },
+        {
+          "id": "markup",
+          "description": "Totalentreprenør påslag (15%)",
+          "unit": "%",
+          "quantity": 1,
+          "unit_price": 1478.1,
+          "total": 1478.1,
+          "isTeLine": true
+        }
+      ],
+      "created_at": "2026-05-20T10:46:52.228Z",
+      "updated_at": "2026-05-20T10:47:33.196Z"
+    },
+    {
+      "id": 25,
+      "sender_id": 3,
+      "receiver_id": 4,
+      "title": "Videresendt: Endring 1 - Rørlegger AS",
+      "reference": "KEO-2-1",
+      "price": 35225.65,
+      "time_days": 11,
+      "description": "Opprinnelig krav fra Kari Nilsen (EO-11):\nDette er en automatisk generert test-KEO for Rørlegger AS. Gjelder ekstraarbeid for elektro.",
+      "status": "Innsendt",
+      "parent_keo_id": 11,
+      "markup_percent": 15,
+      "extra_costs": 0,
+      "discipline": "Rør",
+      "calculation_lines": [
+        {
+          "id": "ue-flat",
+          "description": "Opprinnelig sum",
+          "unit": "stk",
+          "quantity": 1,
+          "unit_price": 30631,
+          "total": 30631
+        },
+        {
+          "id": "markup",
+          "description": "Totalentreprenør påslag (15%)",
+          "unit": "%",
+          "quantity": 1,
+          "unit_price": 4594.65,
+          "total": 4594.65,
+          "isTeLine": true
+        }
+      ],
+      "created_at": "2026-05-20T12:16:20.213Z",
+      "updated_at": "2026-05-20T12:16:20.213Z"
+    },
+    {
+      "id": 26,
+      "sender_id": 3,
+      "receiver_id": 4,
+      "title": "Videresendt: Endring 4 - Elektro AS",
+      "reference": "KEO-1-4",
+      "price": 33129.2,
+      "time_days": 4,
+      "description": "Opprinnelig krav fra Ola Nordmann (EO-4):\nDette er en automatisk generert test-KEO for Elektro AS. Gjelder ekstraarbeid for bygg.",
+      "status": "Innsendt",
+      "parent_keo_id": 4,
+      "markup_percent": 15,
+      "extra_costs": 0,
+      "discipline": "Elektro",
+      "calculation_lines": [
+        {
+          "id": "ue-flat",
+          "description": "Opprinnelig sum",
+          "unit": "stk",
+          "quantity": 1,
+          "unit_price": 28808,
+          "total": 28808
+        },
+        {
+          "id": "markup",
+          "description": "Totalentreprenør påslag (15%)",
+          "unit": "%",
+          "quantity": 1,
+          "unit_price": 4321.2,
+          "total": 4321.2,
+          "isTeLine": true
+        }
+      ],
+      "created_at": "2026-05-20T12:16:59.540Z",
+      "updated_at": "2026-05-20T12:16:59.540Z"
+    },
+    {
+      "id": 27,
+      "sender_id": 1,
+      "receiver_id": 3,
+      "title": "Vi tester en KOE",
+      "reference": "1234 tegning",
+      "price": 6750,
+      "time_days": 2,
+      "description": "Det blir vi nødt til da vi ikek ser annen løsning og vi ikke er løsningsorienterte utover dette",
+      "status": "Under behandling",
+      "markup_percent": 0,
+      "extra_costs": 0,
+      "discipline": "Elektro",
+      "calculation_lines": [
+        {
+          "id": "1",
+          "description": "SJekke trykket",
+          "unit": "Timer",
+          "quantity": 9,
+          "unit_price": 750,
+          "total": 6750
+        }
+      ],
+      "created_at": "2026-05-20T12:23:20.834Z",
+      "updated_at": "2026-05-20T12:24:34.276Z"
+    },
+    {
+      "id": 28,
+      "sender_id": 3,
+      "receiver_id": 4,
+      "title": "Videresendt: Vi tester en KOE",
+      "reference": "1234 tegning",
+      "price": 25762.5,
+      "time_days": 2,
+      "description": "Opprinnelig krav fra Ola Nordmann (EO-27):\nDet blir vi nødt til da vi ikek ser annen løsning og vi ikke er løsningsorienterte utover dette",
+      "status": "Innsendt",
+      "parent_keo_id": 27,
+      "markup_percent": 15,
+      "extra_costs": 18000,
+      "discipline": "Elektro",
+      "calculation_lines": [
+        {
+          "id": "1",
+          "description": "SJekke trykket",
+          "unit": "Timer",
+          "quantity": 9,
+          "unit_price": 750,
+          "total": 6750
+        },
+        {
+          "id": "1779279851109",
+          "description": "Vi må også ha noen kroner for manglende løsningsevne",
+          "unit": "Timer",
+          "quantity": 12,
+          "unit_price": 1500,
+          "total": 18000,
+          "isTeLine": true
+        },
+        {
+          "id": "markup",
+          "description": "Totalentreprenør påslag (15%)",
+          "unit": "%",
+          "quantity": 1,
+          "unit_price": 1012.5,
+          "total": 1012.5,
+          "isTeLine": true
+        }
+      ],
+      "created_at": "2026-05-20T12:24:34.272Z",
+      "updated_at": "2026-05-20T12:24:34.272Z"
+    },
+    {
+      "id": 29,
+      "sender_id": 3,
+      "receiver_id": 4,
+      "title": "Videresendt: Endring 10 - Elektro AS",
+      "reference": "KEO-1-10",
+      "price": 23475.8,
+      "time_days": 8,
+      "description": "Opprinnelig krav fra Ola Nordmann (EO-10):\nDette er en automatisk generert test-KEO for Elektro AS. Gjelder ekstraarbeid for annet.",
+      "status": "Innsendt",
+      "parent_keo_id": 10,
+      "markup_percent": 15,
+      "extra_costs": 7500,
+      "discipline": "Elektro",
+      "calculation_lines": [
+        {
+          "id": "ue-flat",
+          "description": "Opprinnelig sum",
+          "unit": "stk",
+          "quantity": 1,
+          "unit_price": 13892,
+          "total": 13892
+        },
+        {
+          "id": "1779279930847",
+          "description": "Enda en post fra TE",
+          "unit": "Timer",
+          "quantity": 5,
+          "unit_price": 1500,
+          "total": 7500,
+          "isTeLine": true
+        },
+        {
+          "id": "markup",
+          "description": "Totalentreprenør påslag (15%)",
+          "unit": "%",
+          "quantity": 1,
+          "unit_price": 2083.7999999999997,
+          "total": 2083.7999999999997,
+          "isTeLine": true
+        }
+      ],
+      "created_at": "2026-05-20T12:25:40.260Z",
+      "updated_at": "2026-05-20T12:25:40.260Z"
+    },
+    {
+      "id": 30,
+      "sender_id": 2,
+      "receiver_id": 3,
+      "title": "<zx<zx<zx <zx",
+      "reference": "",
+      "price": 7500,
+      "time_days": 1,
+      "description": " asdasdas",
+      "status": "Utkast",
+      "markup_percent": 0,
+      "extra_costs": 0,
+      "discipline": "Rør",
+      "calculation_lines": [
+        {
+          "id": "1",
+          "description": "Egen post asd asdasd",
+          "unit": "Timer",
+          "quantity": 10,
+          "unit_price": 750,
+          "total": 7500
+        }
+      ],
+      "created_at": "2026-05-20T14:42:58.624Z",
+      "updated_at": "2026-05-20T14:42:58.624Z",
+      "history": [
+        {
+          "timestamp": "2026-05-20T14:42:58.624Z",
+          "user_id": 2,
+          "user_name": "Kari Nilsen",
+          "user_role": "UE",
+          "action": "Opprettet som utkast",
+          "comment": "Kladd opprettet og lagret"
+        }
+      ]
+    }
+  ]
+}
